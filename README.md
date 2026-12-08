@@ -6,7 +6,7 @@
 
 An entry for [The GPS Has No Idea Where You Are](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52) on make.fun.
 
-The program writes exactly one line — a single joke in the voice of a GPS unit speaking to a driver who is completely lost — to `/output/entry.txt`. The line leans on a real incident: in January 2013, Belgian driver Sabine Moreau set out on a short trip to pick up a friend at Brussels-North station and, following her satnav, ended up 1,450 kilometres away in Zagreb, Croatia, two days later. The GPS stays calm and chirpy through all of it.
+The program writes exactly one line — a single joke in the voice of a GPS unit speaking to a driver who is completely lost — to `/output/entry.txt`. The line leans on a real incident: on Saturday 5 January 2013, Belgian driver Sabine Moreau left home to pick up a friend at Brussels-North station and, following her satnav, ended up 1,450 kilometres away in Zagreb, Croatia, on Monday. The GPS stays calm and chirpy through all of it, announcing the 1,450-kilometre detour as if it were the next turn.
 
 ## Run
 
